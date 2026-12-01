@@ -15,10 +15,10 @@ if not TELEGRAM_BOT_TOKEN:
 
 # --- Настройки условия сигнала по умолчанию ---
 DEFAULT_MIN_PRICE_RISE = 5
-DEFAULT_MAX_PRICE_RISE = 10
+DEFAULT_MAX_PRICE_RISE = 5
 
 # --- Настройки падения цены ---
-DEFAULT_MIN_PRICE_DROP = 10
+DEFAULT_MIN_PRICE_DROP = 2.5
 DEFAULT_MAX_PRICE_DROP = 10
 
 # --- Настройки диапазона тренда (24h) по умолчанию ---
@@ -32,7 +32,7 @@ DEFAULT_MIN_24H_VOLUME_USDT = 1_000_000
 DEFAULT_FUNDING_FILTER_ONLY_NEGATIVE = False
 
 # --- Параметры опроса API и контроля ---
-TIME_WINDOW = 60 * 5
+TIME_WINDOW = 60 * 60
 POLL_INTERVAL = 5
 COOLDOWN_MINUTES = 15
 DAILY_ALERT_LIMIT = 100
