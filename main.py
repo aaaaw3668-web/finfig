@@ -23,7 +23,7 @@ DEFAULT_MAX_PRICE_DROP = 2.5
 
 # --- Настройки диапазона тренда (24h) по умолчанию ---
 DEFAULT_MIN_24H_TREND = -100
-DEFAULT_MAX_24H_TREND = -10
+DEFAULT_MAX_24H_TREND = 0
 
 # --- Фильтр по суточному объему (в USDT) по умолчанию ---
 DEFAULT_MIN_24H_VOLUME_USDT = 100000
